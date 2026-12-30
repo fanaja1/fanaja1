@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Fanaja 👋
 
-<!--
-**fanaja1/fanaja1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack JavaScript developer from Madagascar 🇲🇬
+Développeur fullstack JavaScript, passionné par la musique, l'IA et les outils créatifs.
 
-Here are some ideas to get you started:
+## 🚀 Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[attendy](https://github.com/fanaja1/attendy)** — Attendance app with QR codes (TypeScript)
+- **[gesture_drums](https://github.com/fanaja1/gesture_drums)** — Real-time virtual drums controlled by hand gestures through a webcam
+- **[speedscore](https://github.com/fanaja1/speedscore)** — Fast music score tool (Python)
+- **[BiblioManager](https://github.com/fanaja1/BiblioManager)** — Web app for library management
+
+## 🛠️ Tech I use
+
+JavaScript · TypeScript · Python · Node.js · Web APIs · AI tools
+
+## 🎵 Beyond code
+
+Music, design, presentations and 3D — I like building tools where technology meets creativity.
+
+## 🌱 Currently
+
+Building in public and staying active on GitHub, one project at a time.
